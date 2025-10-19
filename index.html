@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeatCanvas 🎵</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎶 BeatCanvas</h1>
+    <p>Upload your music and watch the beats paint the screen!</p>
+
+    <input type="file" id="file" accept="audio/*" />
+    <canvas id="visualizer"></canvas>
+
+    <div class="controls">
+      <select id="mode">
+        <option value="bars">Bars</option>
+        <option value="circle">Circle</option>
+        <option value="wave">Wave</option>
+      </select>
+      <button id="snapshot">📸 Capture</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
